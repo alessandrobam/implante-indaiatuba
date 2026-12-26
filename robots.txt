@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://implanteindaiatuba.com.br/sitemap.xml
